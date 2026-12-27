@@ -3,7 +3,7 @@ module github.com/marcbran/jsonnet-plugin-http
 go 1.26.0
 
 require (
-	github.com/marcbran/jpoet v0.29.0
+	github.com/marcbran/jpoet v0.30.0
 	github.com/stretchr/testify v1.12.1
 )
 
